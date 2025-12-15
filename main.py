@@ -1,0 +1,6 @@
+name=str(input("What is your name:"))
+age=int(input("What is your age:"))
+phone_number=int(input("What is your phone number:"))
+gender=str(input("What is your gender M or F:"))
+weight=float(input("What is your weight"))
+print(name,age,phone_number,gender,weight)
